@@ -3263,4 +3263,7 @@
 {"plane":"pp49-1343","source":"andre","instance":{"q":7,"d":2,"automorphismSequence":[0,0,1,1,0]}}
 {"plane":"pp49-1344","source":"andre","instance":{"q":7,"d":2,"automorphismSequence":[1,0,0,1,0]}}
 {"plane":"pp49-1345","source":"andre","instance":{"q":7,"d":2,"automorphismSequence":[1,0,0,0,1]}}
+{"plane":"pp49-1346","source":"andre","instance":{"q":7,"d":2,"automorphismSequence":[1,0,0,0,0]}}
 {"plane":"pp49-1346","source":"hall","instance":{"q":7}}
+{"plane":"pp49-1346","source":"andre","instance":{"q":7,"d":2,"automorphismSequence":[1,0,0,0,0]}}
+{"plane":"pp49-1347","source":"andre","instance":{"q":7,"d":2,"automorphismSequence":[0,0,0,0,0]}}
